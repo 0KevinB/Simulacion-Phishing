@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acción requerida: Verifique su cuenta de Microsoft</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f2f1;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            border-bottom: 1px solid #e1dfdd;
+        }
+        .logo-container {
+            display: inline-block;
+        }
+        .logo {
+            height: 24px;
+        }
+        .content {
+            padding: 40px;
+        }
+        .alert-box {
+            background-color: #fff4ce;
+            border-left: 4px solid #ffb900;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+        .alert-title {
+            font-weight: 600;
+            color: #323130;
+            margin: 0 0 8px 0;
+            font-size: 15px;
+        }
+        .alert-text {
+            color: #323130;
+            margin: 0;
+            font-size: 14px;
+            line-height: 20px;
+        }
+        h1 {
+            color: #323130;
+            font-size: 20px;
+            font-weight: 600;
+            margin: 0 0 16px 0;
+        }
+        p {
+            color: #323130;
+            font-size: 14px;
+            line-height: 20px;
+            margin: 0 0 16px 0;
+        }
+        .button-container {
+            margin: 30px 0;
+        }
+        .verify-button {
+            display: inline-block;
+            background-color: #0078d4;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 2px;
+        }
+        .verify-button:hover {
+            background-color: #106ebe;
+        }
+        .info-box {
+            background-color: #f3f2f1;
+            padding: 16px;
+            margin: 24px 0;
+            border-radius: 2px;
+        }
+        .info-title {
+            font-weight: 600;
+            color: #323130;
+            margin: 0 0 8px 0;
+            font-size: 14px;
+        }
+        .info-text {
+            color: #605e5c;
+            margin: 0;
+            font-size: 13px;
+            line-height: 18px;
+        }
+        .footer {
+            background-color: #f3f2f1;
+            padding: 24px 40px;
+            border-top: 1px solid #e1dfdd;
+        }
+        .footer-text {
+            color: #605e5c;
+            font-size: 12px;
+            line-height: 16px;
+            margin: 0 0 8px 0;
+        }
+        .footer-links {
+            margin-top: 16px;
+        }
+        .footer-link {
+            color: #0078d4;
+            text-decoration: none;
+            font-size: 12px;
+            margin-right: 16px;
+        }
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+        .small-text {
+            font-size: 12px;
+            color: #605e5c;
+            line-height: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo-container">
+                <svg width="108" height="24" viewBox="0 0 108 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="10.66" height="10.66" fill="#F25022"/>
+                    <rect x="11.77" width="10.66" height="10.66" fill="#7FBA00"/>
+                    <rect y="11.77" width="10.66" height="10.66" fill="#00A4EF"/>
+                    <rect x="11.77" y="11.77" width="10.66" height="10.66" fill="#FFB900"/>
+                </svg>
+                <span style="font-size: 18px; font-weight: 600; color: #5e5e5e; margin-left: 8px; vertical-align: middle;">Microsoft</span>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Alert Box -->
+            <div class="alert-box">
+                <p class="alert-title">⚠️ Acción requerida</p>
+                <p class="alert-text">Hemos detectado actividad inusual en su cuenta. Por su seguridad, debe verificar su identidad.</p>
+            </div>
+
+            <h1>Verificación de seguridad necesaria</h1>
+
+            <p>Estimado usuario,</p>
+
+            <p>Detectamos un intento de inicio de sesión desde una ubicación no reconocida. Como parte de nuestro compromiso con la seguridad de su cuenta, necesitamos que confirme que fue usted quien intentó acceder.</p>
+
+            <p><strong>Detalles del intento de acceso:</strong></p>
+            <ul style="color: #323130; font-size: 14px; line-height: 20px; margin: 0 0 16px 0;">
+                <li>Fecha: 28 de enero de 2026</li>
+                <li>Hora: 13:00 GMT-5</li>
+                <li>Ubicación: Desconocida</li>
+                <li>Dispositivo: Desconocido</li>
+            </ul>
+
+            <p>Si fue usted, haga clic en el botón siguiente para verificar su identidad y restablecer el acceso completo a su cuenta:</p>
+
+            <!-- Button -->
+            <div class="button-container">
+                <a href="http://localhost:3000" class="verify-button">Verificar mi cuenta ahora</a>
+            </div>
+
+            <p class="small-text">O copie y pegue este enlace en su navegador:<br>
+            <a href="http://localhost:3000" style="color: #0078d4; font-size: 12px;">http://localhost:3000</a></p>
+
+            <!-- Info Box -->
+            <div class="info-box">
+                <p class="info-title">⏰ Esta verificación expira en 24 horas</p>
+                <p class="info-text">Si no verifica su cuenta dentro de las próximas 24 horas, su acceso será temporalmente suspendido para proteger su información.</p>
+            </div>
+
+            <p>Si no reconoce esta actividad, le recomendamos que cambie su contraseña de inmediato y revise la actividad reciente de su cuenta.</p>
+
+            <p style="margin-top: 30px;">Atentamente,<br>
+            <strong>El equipo de seguridad de Microsoft</strong></p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p class="footer-text">Este es un mensaje automático del equipo de seguridad de cuentas de Microsoft. Por favor, no responda a este correo.</p>
+            
+            <p class="footer-text" style="margin-top: 16px;">Microsoft Corporation<br>
+            One Microsoft Way<br>
+            Redmond, WA 98052, USA</p>
+
+            <div class="footer-links">
+                <a href="#" class="footer-link">Centro de privacidad</a>
+                <a href="#" class="footer-link">Términos de uso</a>
+                <a href="#" class="footer-link">Ayuda</a>
+            </div>
+
+            <p class="footer-text" style="margin-top: 16px; font-size: 11px;">
+                © 2026 Microsoft Corporation. Todos los derechos reservados.
+            </p>
+
+            <!-- Educational warning -->
+            <div style="background-color: #ff4444; color: white; padding: 12px; margin-top: 20px; border-radius: 2px; text-align: center;">
+                <strong>⚠️ SIMULACIÓN EDUCATIVA - ESTE NO ES UN EMAIL REAL DE MICROSOFT</strong>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
